@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Timetable</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        thead th {
+            background-color: #e8eef7;
+        }
+        caption {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .lunch {
+            background-color: #fff2cc;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+    </style>
+</head>
+<body>
+    <h1>Course Timetable</h1>
+
+    <table>
+        <caption>Weekly Class Timetable (Monday to Friday)</caption>
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">9:00–10:00</th>
+                <th scope="col">10:00–11:00</th>
+                <th scope="col">11:00–12:00</th>
+                <th scope="col">12:00–1:00</th>
+                <th scope="col">1:00–2:00</th>
+                <th scope="col">2:00–3:00</th>
+                <th scope="col">3:00–4:00</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Monday</th>
+                <td>Discrete Mathematics</td>
+                <td>Data Structures</td>
+                <td colspan="2">Python Programming Lab</td>
+                <td class="lunch" rowspan="5">Lunch Break</td>
+                <td>Computer Networks</td>
+                <td>Study / Lab Practice</td>
+            </tr>
+            <tr>
+                <th scope="row">Tuesday</th>
+                <td>Database Systems</td>
+                <td>Discrete Mathematics</td>
+                <td>Operating Systems</td>
+                <td>Computer Networks</td>
+                <td>Web Development</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <th scope="row">Wednesday</th>
+                <td>Data Structures</td>
+                <td>Database Systems</td>
+                <td colspan="2">Database Management Lab</td>
+                <td>Discrete Mathematics</td>
+                <td>Algorithms Tutorial</td>
+            </tr>
+            <tr>
+                <th scope="row">Thursday</th>
+                <td>Computer Networks</td>
+                <td>Operating Systems</td>
+                <td>Discrete Mathematics</td>
+                <td>Database Systems</td>
+                <td>Mini Project</td>
+                <td>Study / Lab Practice</td>
+            </tr>
+            <tr>
+                <th scope="row">Friday</th>
+                <td>Discrete Mathematics</td>
+                <td>Data Structures</td>
+                <td>Computer Networks</td>
+                <td>Operating Systems</td>
+                <td>AI & Machine Learning</td>
+                <td>Software Engineering</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p><a href="handbook.html">Back to handbook</a></p>
+</body>
+</html>
